@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import Dashboard from './components/Dashboard.jsx'
 import ErrorState from './components/ErrorState.jsx'
 import Footer from './components/Footer.jsx'
@@ -153,6 +154,7 @@ export default function App() {
       </main>
 
       <Footer />
+      <Analytics />
     </div>
   )
 }
